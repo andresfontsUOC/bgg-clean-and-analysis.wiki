@@ -4,8 +4,8 @@ Instalar `pandas`
 
 Instalar `plotly`
 
-`conda install -c plotly plotly`
+`conda install -y -c plotly plotly`
 
 Instalar `statsmodels`
 
-`conda install -c conda-forge statsmodels`
+`conda install -y -c conda-forge statsmodels`
