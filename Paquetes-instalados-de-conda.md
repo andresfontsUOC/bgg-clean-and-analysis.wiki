@@ -9,3 +9,6 @@ Instalar `plotly`
 Instalar `statsmodels`
 
 `conda install -y -c conda-forge statsmodels`
+
+Instalar `seaborn`
+`conda install -y -c anaconda seaborn`
