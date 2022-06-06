@@ -4,7 +4,7 @@ Utilizaremos jupyter notebook para realizar la PRA2, mismo conda env que en PRA1
 
 Action Items
 * Revisar instalacion jupyter notebook en conda y compartir instrucciones
-* Apartado 1 - Andres Fots -> *HECHO!*
+* Apartado 1 - Andres Fots -> **HECHO!**
 * Apartado 2 y 3 - Ignacio
 
 Siguiente reunión Jueves 26 de mayo (16h)
